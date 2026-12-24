@@ -1695,6 +1695,8 @@ dimwishlist:item=4237970862&perks=1195158366,4082225868#notes:PvP; BB B-Tier; MW
 dimwishlist:item=4237970862&perks=1195158366,2846385770#notes:PvP; BB B-Tier; MW: Not specified; Encore + Rangefinder; Also good; Traits only
 
 // Bygones — Standard — item 767170345
+dimwishlist:item=767170345&perks=1482024992,1885400500,1517798362,31345821,515704826; S-Tier PVP; Stability Masterwork
+dimwishlist:item=767170345&perks=1517798362,31345821,515704826; S-Tier PVP; Stability Masterwork
 dimwishlist:item=767170345&perks=1840239774,3230963543,243981275,3891536761#notes:PvE; BB B-Tier; MW: Reload Speed; Attrition Orbs + Kinetic Tremors; Preferred; Full setup; Use: Utility; splash damage
 dimwishlist:item=767170345&perks=1840239774,3230963543,243981275,4104185692#notes:PvE; BB B-Tier; MW: Reload Speed; Attrition Orbs + Frenzy; Also good; Full setup; Use: Utility; splash damage
 dimwishlist:item=767170345&perks=1840239774,3230963543,3700496672,3891536761#notes:PvE; BB B-Tier; MW: Reload Speed; Shoot to Loot + Kinetic Tremors; Also good; Full setup; Use: Utility; splash damage
@@ -1711,8 +1713,7 @@ dimwishlist:item=767170345&perks=3700496672,4104185692#notes:PvE; BB B-Tier; MW:
 dimwishlist:item=767170345&perks=3619207468,460017080#notes:PvP; BB A-Tier; MW: Stability; Keep Away + Headseeker; Preferred; Traits only
 dimwishlist:item=767170345&perks=2387244414,460017080#notes:PvP; BB A-Tier; MW: Stability; Zen Moment + Headseeker; Also good; Traits only
 dimwishlist:item=767170345&perks=588594999,460017080#notes:PvP; BB A-Tier; MW: Stability; Moving Target + Headseeker; Also good; Traits only
-dimwishlist:item=767170345&perks=1482024992,1885400500,1517798362,31345821,515704826; S-Tier PVP; Stability Masterwork
-dimwishlist:item=767170345&perks=1517798362,31345821,515704826; S-Tier PVP; Stability Masterwork
+
 
 // Cataphract GL3 — Standard — item 2738601016
 dimwishlist:item=2738601016&perks=3525010810,3301904089,3300816228,3078487919,4091460919#notes:PvE; BB A-Tier; MW: Handling; Auto-Loading Holster + Bait and Switch; Preferred; Full setup; Use: Boss damage
